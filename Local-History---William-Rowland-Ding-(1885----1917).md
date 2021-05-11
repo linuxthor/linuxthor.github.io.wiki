@@ -316,8 +316,6 @@ As reported in The Aeroplane magazine:
 
 “..Last Tuesday evening Mr W. Rowland Ding left Gosforth Park for Northallerton, carrying Mrs and Miss Ding as passengers. Owing to darkness he was compelled to land at Willington Co. Durham and complete the journey the next morning..” 
 
-### Crash!
-
  While doing a short passenger flight in Northallerton as part the seventh annual Northallerton Carnival he crashes quite badly after hitting some barbed wire on top of a fence causing significant damage to the plane. Fortunately both he and the passenger, Mr Lewis Prest, are unharmed. 
 
 The Aeroplane magazine reports: 
