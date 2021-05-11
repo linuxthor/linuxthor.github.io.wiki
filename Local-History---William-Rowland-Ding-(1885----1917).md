@@ -78,7 +78,7 @@ In the Sheffield Daily Telegraph 26th September the plane was mentioned:
 “..What is described as a silent monoplane is now to be seen at Hendon. It’s designer Mr W. Rowland Ding claims for it’s strength, silence and speed. He says the monoplane can be driven at full speed yet the engines will be inaudible at a distane of 100 yards..” 
 
 This project was substantially complete by September of 1912 and photographs exist of the finished aircraft. It is believed that, after the plane was test flown in a September Hendon meeting, it was considered to have failed to meet expectations and wasn’t seen or heard about again (I obtained a rare copy of the official history of the Graham-White company and it hardly mentions it) the 35 h.p. Anzani engine seemingly being reused in a different project the next spring. 
-
+![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/wrd_html_4c6bb5fd2dfb441b.png)
  The events of the test flight at the September Hendon meeting were reported in Flight magazine: 
 
 “..while the event of the day was the appearance of the new Graham-White monoplane designed by Mr Ding. Although on more or less conventional lines this little monoplane, posesses several original and interesting features. The principal of these is the fitting of a streamlined silencer with a 35 h.p “Y” Anzani engine. The overall length of the monoplane is about 24 ft and the span is 31 ft. Marcel Desoutter occupied the pilot’s seat, and after a preliminary run of the engine gave the signal to let go. In a few hundred yards the monoplane was seen to rise off the ground and thus continue until the end of the aerodrome was reached, when Desoutter switched off – Flash! Bang!! It was only a backfire in the silencer but Desoutter didn’t know this and promptly came down; he turned the machine around and flew back towards the sheds finishing with another Brock’s Benefit display..” 
@@ -630,6 +630,7 @@ last part of the question, therefore, does not arise..”
 “..In 1917, the Blackburn test- pilot Roland Ding (sic) crashed to his death in an experimental plane in Roundhay Park in front of a horrified crowd of on-lookers..”
 
  Later that year the staff of Blackburn funded the erection of a large bronze plaque featuring the face of Ding which was installed at the gates of the Olympia Works in Roundhay. 
+![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/wrd_html_b316e21432a15b8b.png)
 
 This wasn’t the only legacy of Ding at the Olympia Works factory - His dog Paddy, a brindle Terrier who had joined him on many flights became the guard dog of the factory and was said to be exceptionally good at his job – sometimes challenging workers he was otherwise friendly with if they turned up at unusual hours! He became known for catching the tram outside the factory at lunch to go and see various butchers who would feed him scraps. He died in 1925 and was written about in the Yorkshire Evening Post on the 21st November:       
 
