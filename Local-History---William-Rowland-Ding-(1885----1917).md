@@ -20,6 +20,7 @@
 “..Philosophical habits and a love for mechanics were strangely intertwined in the only Son from early boyhood. Little wonder, therefore, that in his scholastic career so rosily begun at St Edmunds, Canterbury, he wilfully omitted the university “finish” so often planned for him by his mother and went direct to a collegiate course in London, where for his study of the  applied sciences he had a friend and tutor in Silvanus Thompson, the well known scientific engineer...” 
 
 Silvanus Thompson was a popular professor and the author of several books. Studying under Professor Thompson was a major draw and brought many students to the imposing building that was the Finsbury Technical College (described in the book ‘Silvanus Phillips Thompson – His Life and Letters’ as “a dingy-looking stone building in harmony with it’s surroundings” the neighbourhood where it was located drawing praise only for “being central for trams and railways from the outlying suburbs of London.”)    
+![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/wrd_html_fcf5dfb6943f31d7.jpg)
 
  Admission into Finsbury Technical College required the passing of a challenging entrance examination, however, even for those who could meet the academic standard a place wasn’t guaranteed as there were were many more students than places and the college could afford to be selective. Students were typically 16 or older (it was rare for those younger than 16 to pass the exam but there are cases of 14 or 15 year olds attending) 
 
