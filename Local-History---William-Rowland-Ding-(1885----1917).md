@@ -3,13 +3,15 @@
 
 ### Introduction
 
-## Early life
+ Rowland Ding was the chief test pilot for the Blackburn Aircraft factory when he tragically lost his life in an accident on the evening of Saturday the 12th of May 1917 near Roundhay Park, Leeds. The crash that cost Rowland Ding his life is quite well documented in a number of sources (some more accurate than others..) but information about his earlier life and career has been historically harder to find. Thankfully a number of early aviation publications are now available digitally either via the publisher or via the Internet Archive project (archive.org) allowing a large volume of additional material to be located. I am also very grateful to the staff of the archives of BAE Systems at Brough for allowing me to visit and view numerous original copies of 'The Olympian' magazine and photographs held in their collection. I hope that the information I have collected will help to provide additional context about Rowland Ding, his life and his career.      
+
+### Early life
 
  William Rowland Ding was born on the 19th August 1885 in Alsager Cheshire. Rowland’s Father, William Ding, was Rector of the Parish, an important figure in the local community.
 
  The young Rowland was said to be always busy “inventing things” and showed a great aptitude for engineering subjects. 
 
- Rowland was educated at St Edmunds Clergy School, Canterbury.  Rowland’s father died while he was a teenager. Rowland continued his studies at the Finsbury Technical College where he studied electrical engineering under Professor Silvanus Thompson. 
+ Rowland was educated at St Edmund's Clergy School, Canterbury.  Rowland’s father died while he was a teenager. Rowland continued his studies at the Finsbury Technical College where he studied electrical engineering under Professor Silvanus Thompson. 
 
  As would be reported many years later in ‘The Olympian’ - internal magazine of Blackburn Aircraft Company: 
 
