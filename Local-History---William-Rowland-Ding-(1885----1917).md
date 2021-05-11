@@ -341,6 +341,8 @@ The damage to the plane is bad enough that it needs to be sent by railway to Han
 
  In November of 1914 the Northern Aircraft Company officially took over the Lakes Flying School in Windermere, the next part of their business plan. Along with the school they get several planes of different designs in various states of repair. The Lakes Flying School had benefited extensively from the engineering of an enigmatic Greek inventor called Oscar Gnospellius – he had designed, constructed and flown several different planes which was complicated by his suffering greatly from sciatica. The Gnospellius hydro-monoplane had been the first plane to take off from water in England in early 1912. The wide expanses of water plus the seaplanes with large floats were ideal for beginners to learn on the lake in relative safety. 
 
+![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/wrd_html_7adcdea5b04984e4.png)
+
 The first adverts for the Northern Aircraft Company Flying School read:
 
 “..THE NORTHERN AIRCRAFT CO., LIMITED HEREBY GIVE NOTICE THAT, having taken over the whole PROPERTY, including HANGARS, etc., of the LAKES FLYING COMPANY, Windermere, they are opening the BEST EQUIPPED AND BEST ORGANISED FLYING SCHOOL IN THIS COUNTRY. 
