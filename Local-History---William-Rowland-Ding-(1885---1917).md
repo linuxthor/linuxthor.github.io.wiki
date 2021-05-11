@@ -1,5 +1,9 @@
 # William Rowland Ding
-                                            1885 - 1917
+## 1885 - 1917
+
+### Introduction
+
+## Early life
 
  William Rowland Ding was born on the 19th August 1885 in Alsager Cheshire. Rowland’s Father, William Ding, was Rector of the Parish, an important figure in the local community.
 
@@ -27,6 +31,8 @@ Tuition at the college was intensely practical. It’s said in the book “The P
 
 By 1907 Ding, still a registered Electrical Engineer was living in South East London and it was at Balham Hill ascension church that he married Victoria Constance Mason, the two having a daughter - Aphra Constance Rowland Ding together the next year while the family were living in Mitcham, Surrey.  
 
+### Model Making
+
  While Ding was busy settling into family life something important was happening in the world of flight. Several years earlier in 1903 the Wright Brothers had managed to achieve some of the first powered flights but their successes weren’t universally believed. The quest to achieve flight had, by this time, attracted a lot of unusual people and wild claims so this was just another unproven claim, especially in France where it appeared that the greatest progress was being made. In 1908 all this changed when the Wright Brothers came to France and made a short exhibition flight that proved their claim.  
 
  After the Wright Brothers flew in France there was an explosion of interest in flying. A few months later the American Samuel Franklin Cody became the first man to fly in England. The larger than life former Wild West Circus Performer Cody was an aviation pioneer known for the ‘man lifting kites’ he developed for military applications. These early flights were short and barely under the control of the pilot who would operate some sort of system of ropes from an exposed position on top of the plane!
@@ -48,6 +54,8 @@ By 1907 Ding, still a registered Electrical Engineer was living in South East Lo
  At the time of the 1911 census the Ding family were guests of the family of Fredrick Montague Dobbs, his wife and two daughters and son in Gunnersby, West London. Fredrick Dobbs listed his occupation as ‘Pianoforte Tuner’ and Ding indicated he was an ‘Aeronautical Engineer’ - at the age of 25 Rowland Ding was already established within the emerging aviation industry, having decided to pursue this dream rather than continue with the comfortable electrical engineering roles he’d spent the last few years working in. 
 
  In January of 1912 Rowland Ding wrote a letter to a magazine and mentioned in it that he had a model that weighed 5 lbs that could take off in 6 feet and another weighing 6 oz that could take off in 3 feet both over “lumpy grass on the common” so it seems like, whatever construction of a full sized aircraft was taking place, it did nothing to slow Rowland’s interest in model aircraft. 
+
+### Hendon
 
  Claude Graham-White was a  larger than life character with enough money to afford all the toys he wanted: cars, motorcycles and now aircraft. While most people would consider themselves fortunate at this time to have just one of those Claude had multiple of each. When he became interested in flying after witnessing some short flights in France he immediately sought out tuition there and made contacts who could supply him with aircraft. After learning to fly and briefly operating a flying school in France (‘The English School’) Graham-White returned to Britain and took it as his personal mission to promote flying. As part of his efforts he established Hendon Aerodrome as a centre for flying in England.
 
@@ -76,6 +84,8 @@ This project was substantially complete by September of 1912 and photographs exi
 (Note: A “Brock’s Benefit refers to a firework display.)
 
  Dings friend and collaborator W.H Sayers took a job around this time as Chief Engineer for A.V Roe company (Avro.) He seems to have also spent some time working and living in Portugal initially in relation to an Avro order from the Portuguese government but then deciding to stay on and take work at a flying school there. Either due to Ding and Sayers being busy with their careers or progress in model aircraft design the Ding-Sayers model airplanes appear to have diminished in popularity at this point. Magazines of the time occasionally referring to them as older designs that had now been obsoleted or expanded upon. It seems like it was around this time the Ding-Sayers company became simply the Ding model company, based in Birmingham. 
+
+### Tour Manager
 
  Whatever the relationship between Ding and Graham-White had been it was certainly very much over by January of 1913 when B.C Hucks advertised for a manager. Benfield Charles Hucks was part of a new breed of travelling flight show. Recognising that thousands flocked to places like Hendon each year the idea of a travelling show emerged. Some land would be obtained, probably a farmers field and an exhibition would be given for a small amount of money. Just as at Hendon it was possible to pay extra to go up on a short flight and many paid for the privilege.  
 
@@ -164,6 +174,8 @@ These Ding Quality Models were written about in The Aeroplane magazine:
 
  The method of constructing the planes is the same as that used on the old Ding-Sayers machines. Special mention should be made of the propellers, which are designed by the W.R. Ding company and manufactured by M. Chauviere..”
 
+### Start of the Northern Aircraft Company
+
  Over the preceding few months a project had been taking shape in the background. Ding’s old schoolfriend from the Finsbury Technical College, Fredrick Handley Page, was now an accomplished aircraft designer and manufacturer and had been working on a new Biplane design in his workshop at Hendon which was nearing completion. Ronald Whitehouse test flew this new design some time in early November of 1913. By late November Rowland Ding and his friend Thomas Lindsay Bainbridge took another series of test flights as passengers over a week with a view to buying it in connection with a business venture they were working on which was to be known as ‘The Northern Aircraft Company.’ 
 
  Thomas Bainbridge was a member of the Bainbridge family who owned a large department store in Newcastle (later Bainbridges would become Selfridges but people locally still used the Bainbridge’s name.) Rather than being content with this comfortable life Thomas was always keen to find adventure especially outdoors being an accomplished shooter, motorbike rider and eventually joining the military. It’s not known how he and Rowland first met but Bainbridge, like Rowland Ding, was also a qualified Electrical Engineer and interested in flight. A tentitive plan is formed to establish The Northern Aircraft Company, with Thomas Bainbridge as the legal owner of the Handley Page biplane. It has been suggested that they are already thinking about the flying school they would later take over in the Lake District as Rowland Ding asks Handley Page at this early stage about landing gear suitable for use on water.    
@@ -183,6 +195,8 @@ Around this time there appears to have been one last push for sales of Ding Mode
  By January of 1914 B. C. Hucks had performed his 100th loop. What had seemed almost impossible a few months earlier was now becoming a routine part of his aerial shows. Once people heard about the loops they started to turn up in even larger numbers and many chose not to pay to see the show hanging around nearby vantage points instead. In Moortown, Leeds there was a passionate speech from Hucks to the crowd on the subject of the meanness of these freeloaders some of whom had “turned up in motor cars!” (the implication being that they could afford to pay but chose not to..) When this was reported in the local papers some people wrote to Hucks apologising and in some cases even enclosing payment. 
 
  In Febuary the Northern Aircraft Company was officially formed. Directors were the Lord Brothers (Arthur and Reginald - motor car dealers), Thomas Lindsay Bainbridge and William Rowland Ding. The Northern Aircraft Company needed a pilot for their Handley Page biplane so Rowland Ding is signed with the Beaty flying school, based at Hendon, for a £75 course of lessons (adjusted for inflation it would be something like £8,000 or £9,000 in 2020 money.)   
+
+### Learning to Fly
 
  The Beaty school was run by an American called George Beaty who had been a student of the the Wright brothers. His adverts described it as ‘SOME SCHOOL’ and said you could learn quickly and in comfort. For two weeks in late April Rowland Ding was a pupil at the Beaty school qualifying with “just 3 hours tuition.” It’s very possible he’d had earlier practice given the loose nature of licensing a few years earlier and he certainly had considerable exposure to flying by now but Beaty didn’t waste a moment to feature this incredible success in several of his adverts. 
 
@@ -207,6 +221,8 @@ The landing gear is replaced and a silencer is fitted. Handley Page has lined up
  Impossible visibility forced them to land at Eastbourne and wait, so the machine was eventually able to reach Calais by 4:30 p.m. Although no time had been saved, the princess was so delighted with the experience she told Frederick Handley Page she intended to fly the Atlantic, and asked him to build a machine. With his usual adroit business caution H. P. managed to extract a post-dated cheque for £1000, which he explained would give assurance to purchase materials and commence work at once.
 
  His later colleague, G. V. Lachmann, describing the occasion, said: “On the all-important day H.P. cashed the cheque as soon as the bank opened. An hour later the princess telephoned to stop payment - but it was too late” Design then started on 60ft two seater tractor biplane, the ‘L’ 200 – a scaled up and aerodynamically cleaner version of the H.P. Type ‘G’ in which the princess had flown to france, and a Canon-Unne Salmson of 200 h.p. was selected as the power plant..”  
+
+### Touring 
 
  After returning to Hendon he flies to Bath, getting lost twice.The Bath Chronicle and Weekly Gazette reported: 
 
@@ -301,6 +317,8 @@ As reported in The Aeroplane magazine:
 
 “..Last Tuesday evening Mr W. Rowland Ding left Gosforth Park for Northallerton, carrying Mrs and Miss Ding as passengers. Owing to darkness he was compelled to land at Willington Co. Durham and complete the journey the next morning..” 
 
+### Crash!
+
  While doing a short passenger flight in Northallerton as part the seventh annual Northallerton Carnival he crashes quite badly after hitting some barbed wire on top of a fence causing significant damage to the plane. Fortunately both he and the passenger, Mr Lewis Prest, are unharmed. 
 
 The Aeroplane magazine reports: 
@@ -318,6 +336,8 @@ In the Newcastle Journal 31st July 1914:
 “..It’s a good thing that this didn’t happen when you were in it! – Love from Rowley..” 
 
 The damage to the plane is bad enough that it needs to be sent by railway to Handley Page at Hendon for repair. Unfortunately while it is away the First World War breaks out and the plane is requisitioned along with other items at the aerodrome to help in the war effort.        
+
+### Lakes Flying School
 
  In November of 1914 the Northern Aircraft Company officially took over the Lakes Flying School in Windermere, the next part of their business plan. Along with the school they get several planes of different designs in various states of repair. The Lakes Flying School had benefited extensively from the engineering of an enigmatic Greek inventor called Oscar Gnospellius – he had designed, constructed and flown several different planes which was complicated by his suffering greatly from sciatica. The Gnospellius hydro-monoplane had been the first plane to take off from water in England in early 1912. The wide expanses of water plus the seaplanes with large floats were ideal for beginners to learn on the lake in relative safety. 
 
@@ -436,9 +456,9 @@ THE BEATTY SCHOOL OF FLYING, LONDON AERODROME, HENDON, N.W...”
  
  Ding gives lessons at nighttime in late January, something that hadn’t been done before. His friend Flemming-Williams by now an accomplished commercial artist paints the scene and this image along with details of the school and it’s prospectus are featured in magazines. The Flemming-Williams art style would come to be a signature of the Northern Aircraft Company’s adverts and promotional material. In Febuary he has a flight with Lindsay Bainbridge where Bainbridge indulges in a little revolver practice! 
 
- By April Thomas Lindsay Bainbridge is getting ready to go and fight in the war. He spends one more week having flying lessons at the school and bids farewell to his friends. He heads to France by ship and arrives on the day of his (???) birthday. His group comes under attack and he spends the night of his birthday lying in a field. I imagine he, like many, viewed what he was doing as both a necessary duty and an adventure – the full horrors of the war hadn’t been revealed yet and many felt  it could be over in a few months. Tragically he is killed just two days later at the second battle of Ypres while carrying a message over ground that is being heavily shelled.
+ By April Thomas Lindsay Bainbridge is getting ready to go and fight in the war. He spends one more week having flying lessons at the school and bids farewell to his friends. He heads to France by ship and arrives on the morning of his birthday. His group sets off marching and comes under attack and he spends the night of his birthday lying in a field. Tragically he is killed just two days later at the second battle of Ypres while carrying a message over ground that is being heavily shelled.
 
- A letter was read at the Newcastle Weslyan Synod at Durham on the 13th May, an excerpt read:
+ A letter was read at the Newcastle Wesleyan Synod at Durham on the 13th May, an excerpt read:
 
 “..Last night after dark we buried Lieut. Bainbridge and others. It was the most impressive ceremony I have ever attended. It was a beautiful moonlit night as we carried the bodies down the line wrapped in blankets and lying on stretchers. As we passed each entrenched Batallion, the men stood to attention. At about a quarter of a mile from the trenches on a piece of ground where about six other officers lie buried we laid them to rest. The guns were roaring on every side, and the huge fire-balls the Germans threw into the air illuminated the sky. Lieut. Bainbridge was a plucky and good fellow..” 
 
@@ -447,6 +467,8 @@ THE BEATTY SCHOOL OF FLYING, LONDON AERODROME, HENDON, N.W...”
 “..Bequest of an aeroplane by the late Lieut. T. L. Bainbridge, 5th Batt. Northumberland Fusiliers, attached to the Northumbrian Signal Company, Royal Engineers of Holmwood, Clayton Road, Newcastle and Eshott Hall, Felton, Northumberland, and electrical engineer in the firm of Messers. Swan, Hunter and Wigham Richardson, of Wallsend, was killed on April 27th aged 33 years, leaving  estate of the gross value of £32,443 4s 2d, the net personality being £32,016 6. The testator gives his shares in the Northern Aircraft Company and his 100 h.p. aeroplane to W. Rowland Ding, the premises, No. 4 Perivale Gardens, Ealing, to Harry Jasper Cox; an annuity of £300 to his sister, Mrs Lister; and the residue of his property to his mother..”  
 
   During this time Ding performs several test flights with a biplane made by Mann and Grimmer – two model makers turned aircraft designers. Mann was the teacher and Grimmer one of his pupils. When Grimmer left school they went into business together selling model airplanes. Eventually they moved onto full sized aircraft. Their full-sized creation was dogged by issues, some mechanical, some bad luck (e.g tyres bursting or other aircraft moving into the landing area requiring a last minute ‘hop’ over) It seems that despite the issues Ding was happy to continue testing for them. 
+
+### Test Pilot
 
  In June Ding first test flies a Blackburn built B.E.2c model. These government designed planes were built to a fairly conservative design and designed to be an easy to assemble by a variety of aircraft companies. They eventually became criticised for being too slow to outmaneuver German aircraft such as the Fokker (earning them the nickname ‘Fokker Fodder’) but at this point they were just about ‘good enough.’ 
 The Aeroplane magazine wrote about this test flight: 
@@ -500,6 +522,8 @@ It is thought to be at this time Rowland Ding became aware of a plane that Black
 
 “..Two smashed wings, damaged engine, cracked fuselage and a broken under-carriage were all put right in an astonishingly short time, and the special hospitality which Mr Ding extended to some of the employees, by inviting them to the theatre the following week, was but an inadequate expression of the gratitude he felt to them for their smart-ness on this occasion..” 
 
+### Death
+
  On Saturday the 12th of May 1917 Rowland Ding set out to test a B.E.2c. as he had done many times before. What is known as fact is that Ding set off from the Soldiers field shortly after 6 PM and flew away from the park telling those present he was going to have a quick test before taking the inspector up for the official test flight. When he was clear of most of the houses by the park he executed a loop and appeared to try and enter a second loop when the wings of the plane suddenly collapsed. The plane began to fall from the sky as Rowland desparately fought for control (later the control cables and the tubes they sat in would be found to be distorted as they had been pulled so hard in an effort to gain control) As the plane fell towards the ground it’s been suggested that a fire had already started but certainly by the time it crashed at the gates of a house just off Oakwood Lane it was ablaze and it was only due to the swift actions of Major Secker-Walker, a Doctor, that Rowland’s body was pulled free from the wreckage before the 20 feet high flames engulfed it. The air speed indicator was jammed at 120 knots. 
 
 The Leeds Mercury newspaper wrote on the 14th May: 
@@ -551,6 +575,8 @@ A correspondent wrote to the Yorkshire Evening Post on the 14th May:
  An eyewitness suggested, in The Olympian, that Ding may even have tried to save his life after the wing collapsed, by aiming for tall trees on Oakwood Lane, using the rudder for control. It was clarified in ‘The Olympian’: 
 	
 “..An examination of the wreckage did show that the rudder had been forced hard over, for a turnbuckle on the right rudder cable had jammed into one of the copper carrier tubes in the framework of the fuselage..” 
+
+### Aftermath
 
 The inquest was reported in the Leeds Mercury on the 15th May: 
 
