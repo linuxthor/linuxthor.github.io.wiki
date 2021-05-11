@@ -96,8 +96,7 @@ is always a delight to watch, has arranged to give exhibitions at Lincoln on Wed
 and on the Friday and Saturday following. That exhibition finished, he intends going on to Norwich, but the
 date for the latter place is not yet definitely fixed up. By the way, he tells me that he is looking out for a
 reliable manager to whom he can trust all arrangements connected with his flying exhibitions. I shall only be too
-willing to see that letters sent to Mr. Hucks, care of FLIGHT offices, are forwarded to the proper quarter..” (Flight Magazine 
-- January 18th 1913) 
+willing to see that letters sent to Mr. Hucks, care of FLIGHT offices, are forwarded to the proper quarter..” (Flight Magazine January 18th 1913) 
 
  When Hucks advertised for a manager I imagine he got a lot of responses but Rowland Ding might perhaps have stood out due to his knowledge of the theory of aircraft design and having previously given lectures and demonstrations with models. Just three days after Hucks advert was published he gave a show in Lincoln with Rowland Ding as his manager and a few days later Ding gave a lecture to explain how everything worked. No doubt this was a winning combination. 
 
