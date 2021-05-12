@@ -208,9 +208,9 @@ Around this time there appears to have been one last push for sales of Ding Mode
 
  By January of 1914 B. C. Hucks had performed his 100th loop. What had seemed almost impossible a few months earlier was now becoming a routine part of his aerial shows. Once people heard about the loops they started to turn up in even larger numbers and many chose not to pay to see the show. In Moortown, Leeds there was a passionate speech from Hucks to the crowd on the subject of the meanness of these freeloaders some of whom had “turned up in motor cars!” (the implication being that they could afford to pay but chose not to..) When this was reported in the local papers some people wrote to Hucks apologising and in some cases even enclosing payment. 
 
- In February the Northern Aircraft Company was officially formed. Directors were the Lord Brothers (Arthur and Reginald - motor car dealers), Thomas Lindsay Bainbridge and William Rowland Ding. The Northern Aircraft Company needed a pilot for their Handley Page biplane so Rowland Ding is signed up with the Beaty flying school, based at Hendon, for a £75 course of lessons (adjusted for inflation it would be something like £8,000 or £9,000 in 2020 money.)   
+ In February the Northern Aircraft Company was officially formed. Directors were the Lord Brothers (Arthur and Reginald - motor car dealers), Thomas Lindsay Bainbridge and William Rowland Ding. The Northern Aircraft Company needed a pilot for their Handley Page biplane so Rowland Ding is signed up with the Beatty flying school, based at Hendon, for a £75 course of lessons (adjusted for inflation it would be something like £8,000 or £9,000 in 2020 money.)   
 
- The Beaty school was run by an American called George Beaty who had been a student of the the Wright brothers. His adverts described it as ‘SOME SCHOOL’ and said you could learn quickly and in comfort. For two weeks in late April Rowland Ding was a pupil at the Beaty school qualifying with “just 3 hours tuition.” It’s very possible he’d had earlier practice given the loose nature of licensing a few years earlier and he certainly had considerable exposure to flying by now but Beaty didn’t waste a moment to feature this incredible success in several of his adverts. 
+ The Beatty school was run by an American called George Beatty who had been a student of the the Wright brothers. His adverts described it as ‘SOME SCHOOL’ and said you could learn quickly and in comfort. For two weeks in late April Rowland Ding was a pupil at the Beatty school qualifying with “just 3 hours tuition.” It’s very possible he’d had earlier practice given the loose nature of licensing a few years earlier and he certainly had considerable exposure to flying by now but Beatty didn’t waste a moment to feature this incredible success in several of his adverts. 
 
 “..THE BEATTY SCHOOL OF FLYING – Mr W. Rowland Ding took his pilots certificate after 3 ½ hours in the air, 14 days actual training. During his test flights he reached an altitude of 1,150 feet, gliding down from this height with his engine cut off.
 
@@ -301,7 +301,7 @@ After leaving Bath he flies to Harrogate to promote Northern Aircraft Company. H
 
 ![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/dingcrowdsstray.png)
 
-In Harrogate he bases himself in a tent on the Stray and does passenger carrying for several weeks (‘five guinnea flights’) occasionally visiting other towns. Robert Blackburn also has a tent on The Stray at this time. Ding takes some aerial photographs, including a view of the Northern Aircraft Company and Blackburn tents on The Stray. Ding describes his technique of shutting off the engine while taking the exposure to make sure the photograph is completely free of distortion due to vibrations. He submits photographs and a details of his technique to magazines and mentions that his co-director in the Northern Aircraft Company, Reginald Lord  is taking an active role in the running of the company and has arranged flying lessons at the Beaty school for himself. 	
+In Harrogate he bases himself in a tent on the Stray and does passenger carrying for several weeks (‘five guinnea flights’) occasionally visiting other towns. Robert Blackburn also has a tent on The Stray at this time. Ding takes some aerial photographs, including a view of the Northern Aircraft Company and Blackburn tents on The Stray. Ding describes his technique of shutting off the engine while taking the exposure to make sure the photograph is completely free of distortion due to vibrations. He submits photographs and a details of his technique to magazines and mentions that his co-director in the Northern Aircraft Company, Reginald Lord  is taking an active role in the running of the company and has arranged flying lessons at the Beatty school for himself. 	
 
  While Ding is based in Harrogate the Leeds Mercury mention him in an article about flying from the Stray: 
 
@@ -454,7 +454,7 @@ Come and see for yourself – fares returned to pupils.
 
 NORTHERN AIRCRAFT CO., LTD. BOWNESS-ON-WINDERMERE..”  
 
-Prompted by this Beatty decides to run another type of advert.. “CAN THE PUPIL TEACH THE MASTER?” it reads in bold letters. It seems friendly enough but Beaty was certainly by now feeling the squeeze from increasing numbers of flying schools opening. 
+Prompted by this Beatty decides to run another type of advert.. “CAN THE PUPIL TEACH THE MASTER?” it reads in bold letters. It seems friendly enough but Beatty was certainly by now feeling the squeeze from increasing numbers of flying schools opening. 
 
 “..TWO LATE PUPILS OF THE BEATTY SCHOOL (SOME SCHOOL) - 
 
