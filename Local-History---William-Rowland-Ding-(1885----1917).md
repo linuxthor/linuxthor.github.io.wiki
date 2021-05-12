@@ -52,7 +52,7 @@ By 1907 Ding, still a registered Electrical Engineer was living in South East Lo
 
  ![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/wrd_html_c1d5e2ab20739386.png)![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/wrd_html_f264609a7db7f377.png)
 
- In 1910 and 1911 Ding, Sayers and Fleming-Williams all did well in model aircraft competitions. The ‘Ding-Sayers’ and ‘Fleming-Williams’ models were well known with the ‘Ding-Sayers’ looking like nothing else around at the time, combining innovative design features - including an ability to take off from the ground under it’s own power - with long flight times. The ‘Fleming-Williams’ was a design that spawned numerous copycats, Fleming-Williams having invented a number of ideas that became standard on models. Ding, Sayers and Fleming-Williams all wrote to magazines at the time talking about their models and it seems they were very successful.  
+ In 1910 and 1911 Ding, Sayers and Fleming-Williams all did well in model aircraft competitions. The ‘Ding-Sayers’ and ‘Fleming-Williams’ models were well known with the ‘Ding-Sayers’ looking like nothing else around at the time, combining innovative design features (including an ability to take off from the ground under it’s own power) with long flight times. The ‘Fleming-Williams’ was a design that spawned numerous copycats, Fleming-Williams having invented a number of ideas that became standard on models. Ding, Sayers and Fleming-Williams all wrote to magazines at the time talking about their models and it seems they were very successful.  
 
 ![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/dingsayersprize.png)
 
