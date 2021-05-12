@@ -509,10 +509,11 @@ It is thought to be at this time Rowland Ding became aware of a plane that Black
 
  Later that year (certainly by August) Rowland Ding appears to have found himself officially in the role of chief test pilot for Blackburn Aircraft company (Leeds and Brough.) Much of the test flying he was doing involved the B.E.2c aircraft that Blackburn were turning out in quantity for the war effort. At Brough seaplanes could be tested and also it’s been suggested some more experimental designs. The majority of the testing appears to have been the B.E.2c planes that, after being completed on Roundhay Road, were taken to the Soldiers Field in Roundhay Park for test flights. These test flights started to attract crowds and Rowland would sometimes put a show on. 
 
- Starting in August we have reports that Blackburn were making  Rowland Ding a custom monoplane so he could fly between Leeds and Brough. This plane became known as the White Falcon and it’s been suggested it was made, at least in part, from salvaged components that had been scrapped after wartime inspectors deemed them ‘not good enough.’ We know that the engine at least appears to have been salvaged from the Blackburn land-sea monoplane used at Windermere. In Aeronautics magazine February 1917:
+ Starting in August we have reports that Blackburn were making  Rowland Ding a custom monoplane so he could fly between Leeds and Brough. This plane became known as the 'White Falcon' and it’s been suggested it was made, at least in part, from salvaged components that had been scrapped after wartime inspectors deemed them ‘not good enough.’ We know that the engine at least appears to have been salvaged from the Blackburn land-sea monoplane used at Windermere. In Aeronautics magazine February 1917:
 
 “..(Ding), as a matter of fact, is using daily a monoplane, fitted with a 100 h.p. Anzani motor for journeying between Leeds and Brough, and goes up with it in any sort of weather. The machine was built as recently as the latter part of last year. The engine, by the way, was transferred from a Blackburn hydro-monoplane which Mr Ding used for passenger work on Windermere..”  
 
+![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/wrd_html_faccf9c96e40a1da.jpg)
 
  During this time Ding was known to take Blackburn employees on short flights as a reward for their production efforts. As reported in Flight magazine later: 
 
