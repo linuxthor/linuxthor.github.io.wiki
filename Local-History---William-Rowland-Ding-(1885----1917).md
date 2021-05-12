@@ -82,6 +82,8 @@ Flight magazine described the new aircraft as follows:
 the new 35-h.p. Y-type Anzani motors. Its fuselage is to be of torpedo form, and a combination wheel and skid chassis of quite a
 new type is to be fitted..”
 
+![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/wrd_html_4c6bb5fd2dfb441b.png)
+
 In the Sheffield Daily Telegraph 26th September the plane was mentioned:
 
 “..What is described as a silent monoplane is now to be seen at Hendon. It’s designer Mr W. Rowland Ding claims for it’s strength, silence and speed. He says the monoplane can be driven at full speed yet the engines will be inaudible at a distane of 100 yards..” 
@@ -215,6 +217,8 @@ Around this time there appears to have been one last push for sales of Ding Mode
  Tuition on Handley Page monoplanes and Wright Biplanes - £75. 
 
 The Beatty School of Flying, London Aerodrome, Hendon, N. W..” 
+
+![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/wrd_html_59cab52b8fcb820b.png)
 
  Two days after he qualified as a pilot Rowland Ding took delivery of the Handley Page biplane. He’d had several trips in it over the last month as a passenger to test some last minute adjustments but this was the first time solo at the controls. He makes a short flight to Ealing and back and is thrilled with how the plane performs. A few days later he repeats this trip but lands awkwardly and breaks the landing gear as reported in The Aeroplane magazine: 
 
