@@ -54,6 +54,8 @@ By 1907 Ding, still a registered Electrical Engineer was living in South East Lo
 
  In 1910 and 1911 Ding, Sayers and Fleming-Williams all did well in model aircraft competitions. The ‘Ding-Sayers’ and ‘Fleming-Williams’ models were well known with the ‘Ding-Sayers’ looking like nothing else around at the time, combining innovative design features - including an ability to take off from the ground under it’s own power - with long flight times. The ‘Fleming-Williams’ was a design that spawned numerous copycats, Fleming-Williams having invented a number of ideas that became standard on models. Ding, Sayers and Fleming-Williams all wrote to magazines at the time talking about their models and it seems they were very successful.  
 
+![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/dingsayersprize.png)
+
  The Ding-Sayers design that took first prize in a competition was described as follows in in The Aeroplane magazine:
 
 “..This year, for example, the most progressive feature is most decidedly the capacity for rising from the ground demonstrated by the Ding-Sayers model […] The little Ding-Sayers machine not only flew beautifully, but would rise from the ground every time, even though the floor was rough concrete. Moreover the place where the flights were made was full of obstructions, and sooner or later the models would be sure to dash full speed into something hard; but although every effort was made  in this way to break up the Ding-Sayers flyer under conditions that might quite well be experienced in practice, only a single wire came adrift, and that was only unhooked, so it could be replaced without necessitating any sort of structural repair. As an engineering construction on a small scale therefore, the Ding-Sayers model was quite worthy of notice, and as a design of biplane it is distinctly interesting as an adaptation of modern methods to the requirements of models..”
@@ -230,6 +232,8 @@ The landing gear is replaced and a silencer is fitted. Handley Page has lined up
 
 “..Handley Page had at last found a source of finance to build an Atlantic contender for the Daily Mail prize through arranging a taxi flight for Princess Ludwig von Lowenstein-Wertheim in the H.P. Biplane. Piloted by Rowland Ding a director of the Northern Aircraft Co., the new owners of the machine, the princess who had an urgent social engagements in Paris, duly set off from Hendon at seven-thirty on May 21st, despite the English haze and Channel fog. 
 
+![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/dingprincessfly.png)
+
  Impossible visibility forced them to land at Eastbourne and wait, so the machine was eventually able to reach Calais by 4:30 p.m. Although no time had been saved, the princess was so delighted with the experience she told Frederick Handley Page she intended to fly the Atlantic, and asked him to build a machine. With his usual adroit business caution H. P. managed to extract a post-dated cheque for £1000, which he explained would give assurance to purchase materials and commence work at once.
 
  His later colleague, G. V. Lachmann, describing the occasion, said: “On the all-important day H.P. cashed the cheque as soon as the bank opened. An hour later the princess telephoned to stop payment - but it was too late” Design then started on 60ft two seater tractor biplane, the ‘L’ 200 – a scaled up and aerodynamically cleaner version of the H.P. Type ‘G’ in which the princess had flown to france, and a Canon-Unne Salmson of 200 h.p. was selected as the power plant..”  
@@ -255,6 +259,8 @@ The Bath Chronicle and Weekly Gazette reported:
 When it is added that Calais was reached in 15 minutes after leaving Folkestone it will be seen that an average speed of some 135 miles an hour must have been maintained. The pace was indeed terrific, as Mr Ding admits; but the machine will fly under ordinary circumstances nearly 80 miles an hour, and there was a strong wind behind it. The Princess was delighted with her experience, and was quickly on her was to Paris. 
 
  Mr Ding has now completed the arrangements for his Whitsuntide flying program in Bath [..] he has taken a suitable field near the Beckford monument on Lansdown, and here, on Whit-Monday, Tuesday and Wednesday, he will give passenger flights, altitude flights, and exhibitions of trick flying from 4 pm until dusk each day. It is worth noting that passenger flights will be arranged for on the ground. There will be a band in attendance and popular prices will be charged for admission..” 
+
+![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/dingplane.png)
 
  Handley Page, like George Beatty, also chose to capitalise on his relationship with Ding and ran an advert:
 
@@ -290,6 +296,8 @@ After leaving Bath he flies to Harrogate to promote Northern Aircraft Company. H
  As I was unable to see anything at all, I thought the best thing to do would be to make the machine fly as slowly as ever it could. I knew sooner or later I should have to hit something, and so the best thing was to hit it very slowly instead of very fast. 
 
  Fortunately the engine I have – the Anzani – throttles down beautifully, and I managed to slow it down til the aeroplane was only travelling  at about 35 miles and hour, and with teeth set I continued at this pace until suddenly – we hit the ground. Under such conditions a perfect landing could hardly be expected, and it is something to record that there was very little damage done to the aeroplane itself – in fact it was flying again in two days time. When the fog cleared, giving me an opportunity to take my bearings, I found that I had landed in a barley field, about a mile and a half outside Stroud in Gloucestershire, and the most wonderful part was, that it was the only field for many miles around on which a landing was possible. All round were thick forests and very high hills. I had motored to Stroud a good many times previously, and scoured the whole district round to look for a suitable ground on which to give exhibition flying but there was never a one to be found, and ultimately I had to give it up as a hopeless job. However, from above it will be seen that my Handley-Page biplane was more successful and found a ground of it’s own accord. I may congratulate myself, therefore, upon the very lucky ending to what might easily have been a much more serious, not to say tragic, affair..” 
+
+![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/dingcrowdsstray.png)
 
 In Harrogate he bases himself in a tent on the Stray and does passenger carrying for several weeks (‘five guinnea flights’) occasionally visiting other towns. Robert Blackburn also has a tent on The Stray at this time. Ding takes some aerial photographs, including a view of the Northern Aircraft Company and Blackburn tents on The Stray. Ding describes his technique of shutting off the engine while taking the exposure to make sure the photograph is completely free of distortion due to vibrations. He submits photographs and a details of his technique to magazines and mentions that his co-director in the Northern Aircraft Company, Reginald Lord  is taking an active role in the running of the company and has arranged flying lessons at the Beaty school for himself. 	
 
@@ -343,6 +351,8 @@ In the Newcastle Journal 31st July 1914:
 
  The aftermath of this crash is captured by several local photographers and postcards were produced showing the damaged Handley Page biplane nose down in the field, surrounded by spectators,  Rowland Ding sends one of these postcards to his wife and writes on it: 
 
+![](https://github.com/linuxthor/linuxthor.github.io/blob/master/images/northallerton.png?raw=true)
+
 “..It’s a good thing that this didn’t happen when you were in it! – Love from Rowley..” 
 
 The damage to the plane is bad enough that it needs to be sent by railway to Handley Page at Hendon for repair. Unfortunately while it is away the First World War breaks out and the plane is requisitioned along with other items at the aerodrome to help in the war effort.        
@@ -393,6 +403,8 @@ Ding described his arrival at Windermere and early experiments with water planes
  I may say that I have never seen a waterplane in the air, and only know what it looks like from photographs. It was with some fear and trepidation that I opened the engine out and waited to see what would happen. One or two seconds after I started I found that I had not the throttle adjusted quite right and therefore began to adjust it to get more power out of the engine. So busy was I doing this that I did not notice that I had left the water and got some 20 feet in the air, and when I found out what had happened I felt very relieved indeed, as I had been told that the first thing that I would do would be to get the front of the float under water and turn a somersault!
  
  The machine felt so nice in the air that I took it straight up to about 600 or 700 ft., and managed to do quite small circuits. I found out, however, that the side areas were all wrong, and the machine had a great tendency to spin [...] I therefore had a large fin made and fitted to the rear of the machine, and, on trying it again, I found that this was a wonderful improvement, as the machine now seems nice to handle in the air, although somewhat slow, as any I have tried, and there is no tendency to spin at all. The third flight I made with a passenger of about 12 ½ stone and this flight was quite successful. The machine lifts a passenger quite well and will do as small circuits as any machine I have seen. I find landing on the water as easy as landing on terra firma, except perhaps when the lake is so smooth that it looks like glass but one soon gets used to this too..”    
+
+![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/nac1.png)
 
 Further adverts for the school made clear the advantages of studying there:
 
@@ -446,7 +458,7 @@ Prompted by this Beatty decides to run another type of advert.. “CAN THE PUPIL
 
 Mr W. Rowland Ding Chief Pilot and General Manager of the Northern Aircraft Co,. Ltd. Bowness on Windermere obtained his brevet No. 774 on April 28th 1914 after 3 ½ hours training in the air, fourteen days actual training. 
 
-Mr Felix Ruffy, proprieter of the Ruffy School of Flying, London	Aerodrome, Hendon obtained his Brevet No. 888 on August 19th 1914 after 6 hours in the air. 
+Mr Felix Ruffy, proprietor of the Ruffy School of Flying, London Aerodrome, Hendon obtained his Brevet No. 888 on August 19th 1914 after 6 hours in the air. 
 
 CAN THE PUPIL TEACH THE MASTER? 
 
@@ -460,6 +472,8 @@ THE BEATTY SCHOOL OF FLYING, LONDON AERODROME, HENDON, N.W...”
 
  The Northern Aircraft company seemed to enjoy this friendly rivalry with the Beatty school and ran an advert addressing Beatty:
 
+![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/nac2.png)
+
 “..Can the pupil teach the master? YES! THANK GOODNESS! That is the fundamental law of human development, otherwise we would still be wearing fig leaves!
 
  We teach you so that you may one day teach us. We do not push you half-fledged, to fly for your ticket as they do at some schools…” 
@@ -469,6 +483,8 @@ THE BEATTY SCHOOL OF FLYING, LONDON AERODROME, HENDON, N.W...”
  Ding gives lessons at nighttime in late January, something that hadn’t been done before. His friend Flemming-Williams by now an accomplished commercial artist paints the scene and this image along with details of the school and it’s prospectus are featured in magazines. The Flemming-Williams art style would come to be a signature of the Northern Aircraft Company’s adverts and promotional material. In Febuary he has a flight with Lindsay Bainbridge where Bainbridge indulges in a little revolver practice! 
 
  By April Thomas Lindsay Bainbridge is getting ready to go and fight in the war. He spends one more week having flying lessons at the school and bids farewell to his friends. He heads to France by ship and arrives on the morning of his birthday. His group sets off marching and comes under attack and he spends the night of his birthday lying in a field. Tragically he is killed just two days later at the second battle of Ypres while carrying a message over ground that is being heavily shelled.
+
+![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/bainb.png)
 
  A letter was read at the Newcastle Wesleyan Synod at Durham on the 13th May, an excerpt read:
 
