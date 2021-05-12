@@ -88,7 +88,7 @@ new type is to be fitted..”
 
 In the Sheffield Daily Telegraph 26th September the plane was mentioned:
 
-“..What is described as a silent monoplane is now to be seen at Hendon. It’s designer Mr W. Rowland Ding claims for it’s strength, silence and speed. He says the monoplane can be driven at full speed yet the engines will be inaudible at a distane of 100 yards..” 
+“..What is described as a silent monoplane is now to be seen at Hendon. It’s designer Mr W. Rowland Ding claims for it’s strength, silence and speed. He says the monoplane can be driven at full speed yet the engines will be inaudible at a distance of 100 yards..” 
 
 This project was substantially complete by September of 1912 and photographs exist of the finished aircraft. It is believed that, after the plane was test flown in a September Hendon meeting, it was considered to have failed to meet expectations and wasn’t seen or heard about again (the official history of the Graham-White company hardly mentions it) the 35 h.p. Anzani engine seemingly being reused in a different project the next spring. 
 
@@ -102,7 +102,7 @@ This project was substantially complete by September of 1912 and photographs exi
 
 ### Tour Manager
 
- Whatever the relationship between Ding and Graham-White had been it seems like it may have dissolved by January of 1913 when B.C Hucks advertised for a manager. Benfield Charles Hucks was part of a new breed of travelling flight show. Recognising that thousands flocked to places like Hendon each year the idea of a travelling show emerged. Some land would be obtained, probably a farmers field and an exhibition would be given for a small amount of money. Just as at Hendon it was possible to pay extra to go up on a short flight and many paid for the privilege.  
+ Whatever the relationship between Ding and Graham-White had been it seems like it may have dissolved by January of 1913 when B.C Hucks advertised for a manager. Benfield Charles Hucks was part of a new breed of travelling flight show. Recognising that thousands flocked to places like Hendon each year the idea of a travelling show emerged. Some land would be obtained, probably a farmers field or a common and an exhibition would be given for a small amount of money. 
 
 “..Mr. B. C. Hucks, the well-known Bleriot flyer, whose sound and steady handling of his two-seater monoplane
 is always a delight to watch, has arranged to give exhibitions at Lincoln on Wednesday, Tanuary 22nd,
