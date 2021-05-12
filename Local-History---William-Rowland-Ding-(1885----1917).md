@@ -50,7 +50,7 @@ By 1907 Ding, still a registered Electrical Engineer was living in South East Lo
 
  The Ding and Sayers partnership was soon formalised as they went into business together selling model making supplies. The two took out a patent together in March of 1910 in both England and France on their ideas about lateral stability in aircraft. Ding-Sayers Company of Elm Gardens, Mitcham, Surrey. marketed the basic materials such as propellers, rubber band motors, wood and wires to make a wide range of different scratch-built models and self-assembly kits of Ding, Sayers and Fleming-Williams models.
 
- ![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/wrd_html_c1d5e2ab20739386.png)
+ ![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/wrd_html_c1d5e2ab20739386.png)![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/wrd_html_f264609a7db7f377.png)
 
  In 1910 and 1911 Ding, Sayers and Fleming-Williams all did well in model aircraft competitions. The ‘Ding-Sayers’ and ‘Fleming-Williams’ models were well known with the ‘Ding-Sayers’ looking like nothing else around at the time, combining innovative design features - including an ability to take off from the ground under it’s own power - with long flight times. The ‘Fleming-Williams’ was a design that spawned numerous copycats, Fleming-Williams having invented a number of ideas that became standard on models. Ding, Sayers and Fleming-Williams all wrote to magazines at the time talking about their models and it seems they were very successful.  
 
