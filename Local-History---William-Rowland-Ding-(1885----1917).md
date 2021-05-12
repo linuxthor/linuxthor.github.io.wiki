@@ -56,7 +56,7 @@ By 1907 Ding, still a registered Electrical Engineer was living in South East Lo
 
 ![](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/dingsayersprize.png)
 
- The Ding-Sayers design that took first prize in a competition was described as follows in in The Aeroplane magazine:
+ The Ding-Sayers design that took first prize in a competition was described as follows in in 'The Aeroplane' magazine:
 
 “..This year, for example, the most progressive feature is most decidedly the capacity for rising from the ground demonstrated by the Ding-Sayers model […] The little Ding-Sayers machine not only flew beautifully, but would rise from the ground every time, even though the floor was rough concrete. Moreover the place where the flights were made was full of obstructions, and sooner or later the models would be sure to dash full speed into something hard; but although every effort was made  in this way to break up the Ding-Sayers flyer under conditions that might quite well be experienced in practice, only a single wire came adrift, and that was only unhooked, so it could be replaced without necessitating any sort of structural repair. As an engineering construction on a small scale therefore, the Ding-Sayers model was quite worthy of notice, and as a design of biplane it is distinctly interesting as an adaptation of modern methods to the requirements of models..”
 
