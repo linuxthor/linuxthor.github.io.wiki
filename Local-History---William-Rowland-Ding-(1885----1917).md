@@ -96,7 +96,7 @@ This project was substantially complete by September of 1912 and photographs exi
 
 “..while the event of the day was the appearance of the new Graham-White monoplane designed by Mr Ding. Although on more or less conventional lines this little monoplane, posesses several original and interesting features. The principal of these is the fitting of a streamlined silencer with a 35 h.p “Y” Anzani engine. The overall length of the monoplane is about 24 ft and the span is 31 ft. Marcel Desoutter occupied the pilot’s seat, and after a preliminary run of the engine gave the signal to let go. In a few hundred yards the monoplane was seen to rise off the ground and thus continue until the end of the aerodrome was reached, when Desoutter switched off – Flash! Bang!! It was only a backfire in the silencer but Desoutter didn’t know this and promptly came down; he turned the machine around and flew back towards the sheds finishing with another Brock’s Benefit display..” 
 
-(Note: A “Brock’s Benefit refers to a firework display.)
+(Note: A “Brock’s Benefit" refers to a firework display.)
 
  Dings friend and collaborator W.H Sayers took a job around this time as Chief Engineer for A.V Roe company (Avro.) He seems to have also spent some time working and living in Portugal initially in relation to an Avro order from the Portuguese government but then deciding to stay on and take work at a flying school there. Either due to Ding and Sayers being busy with their careers or progress in model aircraft design the Ding-Sayers model airplanes appear to have diminished in popularity at this point. Magazines of the time occasionally referring to them as older designs that had now been obsoleted or expanded upon. It seems like it was around this time the Ding-Sayers company became simply the Ding model company, based in Birmingham. 
 
@@ -267,7 +267,9 @@ When it is added that Calais was reached in 15 minutes after leaving Folkestone 
 “..HANDLEY PAGE AEROPLANES – The ease with which HANDLEY PAGE aeroplanes may be controlled is evidenced by the record of the past week.
 
 April 28th – Mr W. Rowland Ding takes his pilot’s certificate. 
+
 May 21st – 100 h.p. Handley Page biplane, piloted by Mr Rowland Ding, flies to Calais via Eastbourne and returns to Hendon. 
+
 May 26th – 100 h.p. Handley Page biplane, piloted by Mr Rowland Ding, files from Hendon to Bath. 
 
 HANDLEY PAGE LTD. Contractors to the War Office. 72 Victoria Street, S.W...” 
