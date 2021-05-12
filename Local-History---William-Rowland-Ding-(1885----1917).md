@@ -5,11 +5,11 @@
 
 ### Introduction
 
- Rowland Ding was the chief test pilot for the Blackburn Aircraft company when he tragically lost his life in an accident on the evening of Saturday the 12th of May 1917 near Roundhay Park, Leeds. The crash that cost Rowland Ding his life is quite well documented in a number of sources (some more accurate than others..) but information about his earlier life and career has been historically harder to find. Thankfully a number of early aviation publications are now available digitally either via the publisher or via the Internet Archive project (archive.org) allowing a large volume of additional material to be located. I am also very grateful to the staff of the archives of BAE Systems at Brough for allowing me to visit and view numerous original copies of 'The Olympian' magazine and photographs held in their collection. I hope that the information I have collected will help to provide additional context about Rowland Ding, his life and his career.      
+ Rowland Ding was working as the chief test pilot for the Blackburn Aircraft company when he tragically lost his life in an accident on the evening of Saturday the 12th of May 1917 near Roundhay Park, Leeds. The crash that cost Rowland Ding his life is quite well documented in a number of sources (some more accurate than others..) but information about his earlier life and career has been historically harder to find. Thankfully a number of early aviation publications are now available digitally either via the publisher or via the Internet Archive project (archive.org) allowing a large volume of additional material to be located. I am also very grateful to the staff of the archives of BAE Systems at Brough for allowing me to visit and view numerous original copies of 'The Olympian' magazine and photographs held in their collection. I hope that the information I have collected will help to provide additional context about Rowland Ding, his life and his career.      
 
 ### Early life
 
- William Rowland Ding was born on the 19th August 1885 in Alsager Cheshire. Rowland’s Father, William Ding, was Rector of the Parish, an important figure in the local community.
+ William Rowland Ding was born on the 19th August 1885 in Alsager, Cheshire. Rowland’s Father, William Ding, was Rector of the Parish, an important figure in the local community.
 
  The young Rowland was said to be always busy “inventing things” and showed a great aptitude for engineering subjects. 
 
@@ -62,7 +62,7 @@ By 1907 Ding, still a registered Electrical Engineer was living in South East Lo
 
 ![Ding-Sayers](https://github.com/linuxthor/linuxthor.github.io/raw/master/images/wrd_html_1e37b55a3259e6b2.png)
 
-  When Ding made a visit to Ireland in 1910 and gave a demonstration of model flying in Phoenix Park, Dublin, he told the crowd that the models he was showing were, in some cases, a miniature replica of a full sized aircraft which was under construction at the Ding-Sayers company in Surrey. It’s not known how close this project got to completion but it was certainly not finished (it has been suggested that, after a brief period of construction at Brooklands, funds ran out.) The problem many aircraft designer/builders had at this time wasn’t building an airframe but rather obtaining the necessary light but powerful engine to complete it.  
+  When Ding made a visit to Ireland in 1910 and gave a demonstration of model flying in Phoenix Park, Dublin, he told the crowd that the models he was showing were, in some cases, miniature replicas of a full sized aircraft which was under construction at the Ding-Sayers company in Surrey. It’s not known how close this project got to completion but it was certainly not finished (it has been suggested that, after a brief period of construction at Brooklands available funds ran out..) The principal problem many aircraft designer/builders had at this time wasn’t building an airframe but rather obtaining the necessary light but powerful engine to actually complete it.  
 
  At the time of the 1911 census the Ding family were guests of the family of Fredrick Montague Dobbs, his wife and two daughters and son in Gunnersby, West London. Fredrick Dobbs listed his occupation as ‘Pianoforte Tuner’ and Ding indicated he was an ‘Aeronautical Engineer’ - at the age of 25 Rowland Ding was already established within the emerging aviation industry, having decided to pursue this dream rather than continue with the comfortable electrical engineering roles he’d spent the last few years working in. 
 
