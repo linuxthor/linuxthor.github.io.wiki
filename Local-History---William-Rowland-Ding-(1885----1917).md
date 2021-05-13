@@ -32,7 +32,7 @@ Tuition at the college was intensely practical. It’s said in the book “The P
 
 “..He continued at his studies for some years and acquired no small reputation as a lecturer on engineering subjects; and when the world first began to talk of the coming conquest of the air, the new science of aviation instantly gripped his imagination. Indeed, his maiden extempore speech in a London hall was devoted to this fascinating subject..” 
 
- While Ding was a student and a newly qualified Electrical Engineer he lived in East and then North East London  however by 1905 he had moved to Newcastle where he based himself for about two years and it is believed he was managing an Electricity Generating station there. It is said that he first spent some time as a Colliery Engineer in Wales before taking that role but the exact dates he was there are unknown. 
+ While Ding was a student and a newly qualified Electrical Engineer he lived in East and then North East London however by 1905 he had moved to Newcastle where it is believed he managed an Electricity Generating station for a period of around two years. It is said that he first spent some time as a Colliery Engineer in Wales before taking that role but the exact dates he was there are unknown. 
 
 By 1907 Ding, still a registered Electrical Engineer was living in South East London and it was at Balham Hill ascension church that he married Victoria Constance Mason, the two having a daughter - Aphra Constance Rowland Ding together the next year while the family were living in Mitcham, Surrey.  
 
