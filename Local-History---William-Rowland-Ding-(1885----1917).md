@@ -90,7 +90,7 @@ In the Sheffield Daily Telegraph 26th September the plane was mentioned:
 
 “..What is described as a silent monoplane is now to be seen at Hendon. It’s designer Mr W. Rowland Ding claims for it’s strength, silence and speed. He says the monoplane can be driven at full speed yet the engines will be inaudible at a distance of 100 yards..” 
 
-This project was substantially complete by September of 1912 and photographs exist of the finished aircraft. It is believed that, after the plane was test flown in a September Hendon meeting, it was considered to have failed to meet expectations and wasn’t seen or heard about again (the official history of the Grahame-White company hardly mentions it) the 35 h.p. Anzani engine seemingly being reused in a different project the next spring. 
+This project was substantially complete by September of 1912 and photographs exist of the finished aircraft. It has been suggested that, after the plane was test flown in a September Hendon meeting, it may have failed to meet expectations and wasn’t seen or heard about again (the official history of the Grahame-White company hardly mentions it) the 35 h.p. Anzani engine seemingly being reused in a different project the next spring. 
 
  The events of the test flight at the September Hendon meeting were reported in Flight magazine: 
 
