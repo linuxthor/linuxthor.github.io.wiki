@@ -135,7 +135,7 @@ The Lincolnshire Echo reported on 25th January 1913:
 
 “..This airman, who only came to England from Australia to learn flying two years ago, is said to be one of the most remarkable exhibition flyers the world has yet seen. Mr Pickles learned to fly at Brooklands on a Bristol monoplane, which was at that time considered one of the most intricate machines. Since then he has made a name for himself as one of the most daring Hendon aviators, and has flown on every type of aeroplane. Mr Pickles intends to make an extended summer tour, and he is making Gloucester his starting place. He will use a Bleriot monoplane with an extra powerful engine of 60-80 h.p.
 
- Mr Rowland Ding of the Royal Aero Club who is making the arrangements for the exhibition is now in the city, and in an interview with a representative of “the Chronicle” he said that Mr Pickles would introduce many novel features into his flights as Gloucester. In the first place he will carry passengers – the only exhibition flyer who does. He hopes to have a good number of passengers while in the district. He will also give exhibitions of bomb dropping at a target placed on the ground. He will do some despatch carrying, for which his time will be taken, while he will also give demonstrations of speed and fancy flying. Mr Pickles already holds last seasons height record at Hendon (6,950 feet) and while at Gloucester he endeavours to beat the Midlands height record of 7,000 feel set by Mr B. C. Hucks. He will fly over several towns in the neighbourhood, and will drop bills advertising his flights. 
+ Mr Rowland Ding of the Royal Aero Club who is making the arrangements for the exhibition is now in the city, and in an interview with a representative of “the Chronicle” he said that Mr Pickles would introduce many novel features into his flights as Gloucester. In the first place he will carry passengers – the only exhibition flyer who does. He hopes to have a good number of passengers while in the district. He will also give exhibitions of bomb dropping at a target placed on the ground. He will do some despatch carrying, for which his time will be taken, while he will also give demonstrations of speed and fancy flying. Mr Pickles already holds last seasons height record at Hendon (6,950 feet) and while at Gloucester he endeavours to beat the Midlands height record of 7,000 feet set by Mr B. C. Hucks. He will fly over several towns in the neighbourhood, and will drop bills advertising his flights. 
 
 [...]
 
@@ -339,7 +339,7 @@ As reported in The Aeroplane magazine:
 
 “..Last Tuesday evening Mr W. Rowland Ding left Gosforth Park for Northallerton, carrying Mrs and Miss Ding as passengers. Owing to darkness he was compelled to land at Willington Co. Durham and complete the journey the next morning..” 
 
- While doing a short passenger flight in Northallerton as part the seventh annual Northallerton Carnival he crashes quite badly after hitting some barbed wire on top of a fence causing significant damage to the plane. Fortunately both he and the passenger, Mr Lewis Prest, are unharmed. 
+ While doing a short passenger flights in Northallerton as part the seventh annual Northallerton Carnival he crashes quite badly after hitting some barbed wire on top of a fence causing significant damage to the plane. Fortunately both he and the passenger, Mr Lewis Prest, are unharmed. 
 
 The Aeroplane magazine reports: 
 
